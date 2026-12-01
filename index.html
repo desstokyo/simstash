@@ -400,14 +400,6 @@
       transform: scale(1.03);
     }
 
-    .shot-missing-label {
-      font-size: 0.78rem;
-      color: var(--texto-suave);
-      text-align: center;
-      padding: 12px;
-      opacity: 0.85;
-    }
-
     .showcase-hint {
       text-align: center;
       font-size: 0.84rem;
@@ -737,7 +729,7 @@
     <div class="container nav-inner">
       <a href="#" class="brand">
         <img
-          src="./LOGO-SIMSTASH.png"
+          src="LOGO-SIMSTASH.png"
           alt="SimStash"
           class="brand-logo"
           onerror="this.style.display='none'; document.getElementById('brand-fallback').style.display='inline';"
@@ -762,7 +754,7 @@
     <!-- HERO -->
     <section class="hero">
       <img
-        src="./LOGO-SIMSTASH.png"
+        src="LOGO-SIMSTASH.png"
         alt="SimStash"
         class="hero-logo"
         onerror="this.style.display='none'; document.getElementById('hero-logo-fallback').style.display='block';"
@@ -817,13 +809,13 @@
             <div class="shot-box" onclick="abrirLightbox(this)">
               <span class="shot-tag locked">🔒 Bloqueado</span>
               <div class="shot-img-wrap">
-                <img src="./prints/bloqueado-benny.jpg" alt="Post bloqueado BENNY Outfit por Hayabusa" loading="lazy" onerror="tratarErroImagem(this)" />
+                <img src="prints/bloqueado-benny.jpg" alt="Post bloqueado BENNY Outfit por Hayabusa" loading="lazy" />
               </div>
             </div>
             <div class="shot-box unlocked" onclick="abrirLightbox(this)">
               <span class="shot-tag free">✓ No SimStash</span>
               <div class="shot-img-wrap">
-                <img src="./prints/launcher-benny.png" alt="HAYABUSA - Benny Outfit disponível no SimStash" loading="lazy" onerror="tratarErroImagem(this)" />
+                <img src="prints/launcher-benny.png" alt="HAYABUSA - Benny Outfit disponível no SimStash" loading="lazy" />
               </div>
             </div>
           </div>
@@ -839,13 +831,13 @@
             <div class="shot-box" onclick="abrirLightbox(this)">
               <span class="shot-tag locked">🔒 Bloqueado</span>
               <div class="shot-img-wrap">
-                <img src="./prints/bloqueado-dez.jpg" alt="Post bloqueado Dez Fit por OLYMPIAN" loading="lazy" onerror="tratarErroImagem(this)" />
+                <img src="prints/bloqueado-dez.jpg" alt="Post bloqueado Dez Fit por OLYMPIAN" loading="lazy" />
               </div>
             </div>
             <div class="shot-box unlocked" onclick="abrirLightbox(this)">
               <span class="shot-tag free">✓ No SimStash</span>
               <div class="shot-img-wrap">
-                <img src="./prints/launcher-dez.png" alt="Olympian - Dez Fit disponível no SimStash" loading="lazy" onerror="tratarErroImagem(this)" />
+                <img src="prints/launcher-dez.png" alt="Olympian - Dez Fit disponível no SimStash" loading="lazy" />
               </div>
             </div>
           </div>
@@ -861,13 +853,13 @@
             <div class="shot-box" onclick="abrirLightbox(this)">
               <span class="shot-tag locked">🔒 R$ 37,50</span>
               <div class="shot-img-wrap">
-                <img src="./prints/bloqueado-morgana.jpg" alt="Post bloqueado MORGANA Outfit por VICE Sims" loading="lazy" onerror="tratarErroImagem(this)" />
+                <img src="prints/bloqueado-morgana.jpg" alt="Post bloqueado MORGANA Outfit por VICE Sims" loading="lazy" />
               </div>
             </div>
             <div class="shot-box unlocked" onclick="abrirLightbox(this)">
               <span class="shot-tag free">✓ No SimStash</span>
               <div class="shot-img-wrap">
-                <img src="./prints/launcher-morgana.png" alt="VICESims - Morgana Outfit disponível no SimStash" loading="lazy" onerror="tratarErroImagem(this)" />
+                <img src="prints/launcher-morgana.png" alt="VICESims - Morgana Outfit disponível no SimStash" loading="lazy" />
               </div>
             </div>
           </div>
@@ -883,13 +875,13 @@
             <div class="shot-box" onclick="abrirLightbox(this)">
               <span class="shot-tag locked">🔒 Bloqueado</span>
               <div class="shot-img-wrap">
-                <img src="./prints/bloqueado-sanctimony.jpg" alt="Post bloqueado Sanctimony Set por DECAYED" loading="lazy" onerror="tratarErroImagem(this)" />
+                <img src="prints/bloqueado-sanctimony.jpg" alt="Post bloqueado Sanctimony Set por DECAYED" loading="lazy" />
               </div>
             </div>
             <div class="shot-box unlocked" onclick="abrirLightbox(this)">
               <span class="shot-tag free">✓ No SimStash</span>
               <div class="shot-img-wrap">
-                <img src="./prints/launcher-sanctimony.png" alt="DECAYED - Sanctimony Set disponível no SimStash" loading="lazy" onerror="tratarErroImagem(this)" />
+                <img src="prints/launcher-sanctimony.png" alt="DECAYED - Sanctimony Set disponível no SimStash" loading="lazy" />
               </div>
             </div>
           </div>
@@ -1038,22 +1030,9 @@
   </div>
 
   <script>
-    function tratarErroImagem(img) {
-      if (!img || img.dataset.erroTratado) return;
-      img.dataset.erroTratado = '1';
-      img.style.display = 'none';
-      const wrap = img.closest('.shot-img-wrap');
-      if (wrap && !wrap.querySelector('.shot-missing-label')) {
-        const aviso = document.createElement('span');
-        aviso.className = 'shot-missing-label';
-        aviso.textContent = img.alt || 'Imagem indisponível';
-        wrap.appendChild(aviso);
-      }
-    }
-
     function abrirLightbox(elemento) {
       const img = elemento.querySelector('img');
-      if (!img || img.dataset.erroTratado) return;
+      if (!img || !img.complete || img.naturalWidth === 0) return;
       document.getElementById('lightbox-img').src = img.src;
       document.getElementById('lightbox-caption').textContent = img.alt || 'Visualização ampliada';
       document.getElementById('lightbox').classList.add('open');
