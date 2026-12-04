@@ -250,6 +250,21 @@
       opacity: 0.88;
     }
 
+    .smartscreen-tip {
+      display: inline-block;
+      margin-top: 12px;
+      padding: 8px 16px;
+      border-radius: 12px;
+      background: rgba(35, 30, 46, 0.85);
+      border: 1px solid rgba(181, 156, 255, 0.3);
+      font-size: 0.82rem;
+      color: var(--texto-suave);
+    }
+
+    .smartscreen-tip strong {
+      color: var(--acento);
+    }
+
     /* SEÇÃO GENÉRICA */
     .section {
       padding: 44px 0;
@@ -742,10 +757,10 @@
         <a href="#paywall">Paywall &amp; Regras EA</a>
         <a href="#recursos">Por que baixar</a>
         <a href="#apoiar">Apoiar Projeto</a>
-        <a href="#como-usar">Como instalar</a>
+        <a href="#como-usar">Como usar</a>
       </nav>
 
-      <a href="#baixar" class="btn btn-primary btn-sm">Baixar Launcher</a>
+      <a href="https://github.com/desstokyo/app.py/releases/download/v1.0.0/SimStash.Launcher.v1.1.exe" class="btn btn-primary btn-sm">Baixar Launcher</a>
     </div>
   </header>
 
@@ -762,7 +777,7 @@
       <div id="hero-logo-fallback" class="hero-logo-fallback" style="display:none;">SimStash</div>
 
       <div class="pill-top">
-        <span>✦ Conectado • Atualização diária de CCs • 100% Gratuito</span>
+        <span>✦ v1.0.0 Disponível • Atualização diária de CCs • 100% Gratuito</span>
       </div>
 
       <h1>
@@ -775,9 +790,9 @@
       </p>
 
       <div class="hero-actions" id="baixar">
-        <a href="SEU_LINK_DO_SIMSTASH_LAUNCHER_AQUI" class="btn btn-primary">
+        <a href="https://github.com/desstokyo/app.py/releases/download/v1.0.0/SimStash.Launcher.v1.1.exe" class="btn btn-primary">
           <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
-          Baixar SimStash para Windows
+          Baixar SimStash para Windows (v1.0.0)
         </a>
 
         <a href="https://discord.gg/aw7U6KXym" target="_blank" rel="noopener" class="btn btn-discord">
@@ -787,8 +802,12 @@
       </div>
 
       <p class="hero-meta">
-        Windows 10/11 • Atualização diária de CCs • Extração automática de .ZIP • Acesso pelo Discord
+        Windows 10/11 • App portátil (sem instalação) • Extração automática de .ZIP • Acesso pelo Discord
       </p>
+
+      <div class="smartscreen-tip">
+        💡 <strong>Primeira execução no Windows:</strong> se aparecer o aviso do SmartScreen, clique em <strong>"Mais informações"</strong> → <strong>"Executar assim mesmo"</strong>.
+      </div>
     </section>
 
     <!-- GALERIA REAL: CONTEÚDO PRIVADO -> DISPONÍVEL NO SIMSTASH -->
@@ -936,7 +955,7 @@
         <div class="feature-card">
           <div class="feature-icon">🔄</div>
           <h3>Atualização Diária de CCs</h3>
-          <p>Todos os dias novos packs de <strong>CAS</strong>, <strong>Buy/Build</strong> e <strong>Mods/Poses</strong> entram direto no launcher sem você precisar reinstalar o programa.</p>
+          <p>Todos os dias novos packs de <strong>CAS</strong>, <strong>Buy/Build</strong> e <strong>Mods/Poses</strong> entram direto no launcher sem você precisar baixar o programa de novo.</p>
         </div>
 
         <div class="feature-card">
@@ -976,29 +995,29 @@
       </div>
     </section>
 
-    <!-- COMO BAIXAR E INSTALAR -->
+    <!-- COMO BAIXAR E USAR -->
     <section class="section" id="como-usar">
       <div class="section-title">
-        <h2>Como baixar e instalar em menos de 1 minuto</h2>
+        <h2>Como baixar e começar a usar em menos de 1 minuto</h2>
       </div>
 
       <div class="steps-grid">
         <div class="step-card">
           <div class="step-num">1</div>
-          <h3>Baixe e instale no Windows</h3>
-          <p>Clique no botão <strong>Baixar SimStash para Windows</strong>, execute o instalador e conclua a instalação rápida no seu PC.</p>
+          <h3>Baixe e abra no Windows</h3>
+          <p>Clique em <strong>Baixar SimStash para Windows</strong> e abra o <code>.exe</code> direto no seu PC — ele é portátil e não precisa instalar nada.</p>
         </div>
 
         <div class="step-card">
           <div class="step-num">2</div>
           <h3>Conecte sua conta Discord</h3>
-          <p>Abra o SimStash, faça login com um clique pelo Discord e certifique-se de já estar no nosso servidor oficial.</p>
+          <p>Faça login com um clique pelo Discord e certifique-se de já estar no nosso servidor oficial para liberar o catálogo.</p>
         </div>
 
         <div class="step-card">
           <div class="step-num">3</div>
           <h3>Escolha os CCs e abra o jogo</h3>
-          <p>Selecione os CCs que deseja baixar, aguarde a instalação automática na sua pasta <code>Mods</code> e abra o The Sims 4.</p>
+          <p>Selecione os CCs que deseja baixar, aguarde a extração automática na sua pasta <code>Mods</code> e abra o The Sims 4.</p>
         </div>
       </div>
     </section>
@@ -1010,7 +1029,7 @@
         Baixe agora o <strong>SimStash Launcher</strong>, entre no nosso Discord para acompanhar as novidades e aproveite atualizações diárias direto na sua pasta Mods.
       </p>
       <div class="hero-actions">
-        <a href="SEU_LINK_DO_SIMSTASH_LAUNCHER_AQUI" class="btn btn-primary">Baixar SimStash Agora</a>
+        <a href="https://github.com/desstokyo/app.py/releases/download/v1.0.0/SimStash.Launcher.v1.1.exe" class="btn btn-primary">Baixar SimStash Agora (v1.0.0)</a>
         <a href="https://discord.gg/aw7U6KXym" target="_blank" rel="noopener" class="btn btn-discord">Entrar no Discord</a>
       </div>
     </section>
